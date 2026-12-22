@@ -10,4 +10,4 @@
 
 6: grass, wind, autumn, alone
 
-7: now, doing whatever I want
+7: now, **doing whatever I want**
